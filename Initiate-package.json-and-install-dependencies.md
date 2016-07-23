@@ -31,6 +31,10 @@ Or via package manager.
     npm init
 Running `npm init` will create a `package.json` file in your application root. This file will keep record of your application dependencies, as well as document application metadata, such as name, version, keywords and main (entry) file. The dependencies will be stored in a folder called `node_modules`.
 # Edit your package.json file
+    vi package.json
+
+Replace the contents of your `package.json` with the contents below.
+
     {
       "name": "mean-tutorial",
       "version": "1.0.0",
