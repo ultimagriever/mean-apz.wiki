@@ -20,8 +20,11 @@ Install Node.js via your package manager (yum, apt)
     yum -y install nodejs
 ### FreeBSD / OpenBSD
 Install Node.js via the port system.
+
     cd /usr/ports/www/node-devel/ && make install clean
+
 Or via package manager.
+
     pkg install node-devel
 
 # Initiate NPM
