@@ -130,3 +130,13 @@ You should see your application running.
     Database connection ready.
     App now running on port 8080
 
+## Set up your routes
+In order to have our server communicate and manipulate the database, we have to set up routes to which we can request our server for data.
+
+Express has a method for each HTTP verb (GET, POST, PUT, DELETE) to which we can set up our routes.
+
+Configuring a route is as easy as
+
+    app.get('/route-name', (request, response) => {
+      // TODO Implement your logic here
+    });
