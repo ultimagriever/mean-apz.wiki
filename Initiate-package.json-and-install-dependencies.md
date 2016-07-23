@@ -28,25 +28,24 @@ Or via package manager.
     npm init
 Running `npm init` will create a `package.json` file in your application root. This file will keep record of your application dependencies, as well as document application metadata, such as name, version, keywords and main (entry) file. The dependencies will be stored in a folder called `node_modules`.
 # Edit your package.json file
-`
-{
-  "name": "mean-tutorial",
-  "version": "1.0.0",
-  "description": "The complete guide to creating an application using the MEAN stack",
-  "main": "server.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
-  },
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "body-parser": "^1.15.2",
-    "express": "^4.14.0",
-    "mongodb": "^2.2.1"
-  }
-}
-`
+    {
+      "name": "mean-tutorial",
+      "version": "1.0.0",
+      "description": "The complete guide to creating an application using the MEAN stack",
+      "main": "server.js",
+      "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "node server.js"
+      },
+      "author": "",
+      "license": "ISC",
+      "dependencies": {
+        "body-parser": "^1.15.2",
+        "express": "^4.14.0",
+        "mongodb": "^2.2.1"
+      }
+    }
+
     npm install
 This will install all the packages listed under `"dependencies"`.
 
@@ -58,10 +57,9 @@ This will install all the packages listed under `"dependencies"`.
 # Create server.js file
     vi server.js
 ## Require all necessary dependencies
-`
-var express = require('express');
-var path = require('path');
-var bodyParser = require('body-parser');
-var mongodb = require('mongodb');
-var ObjectID = mongodb.ObjectID;
-`
+
+    var express = require('express');
+    var path = require('path');
+    var bodyParser = require('body-parser');
+    var mongodb = require('mongodb');
+    var ObjectID = mongodb.ObjectID;
