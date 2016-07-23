@@ -138,5 +138,10 @@ Express has a method for each HTTP verb (GET, POST, PUT, DELETE) to which we can
 Configuring a route is as easy as
 
     app.get('/route-name', (request, response) => {
-      // TODO Implement your logic here
+      console.log('GET /route-name');
     });
+
+Run your application, then
+
+    curl http://localhost:8080/route-name
+
