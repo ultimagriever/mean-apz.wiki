@@ -79,3 +79,54 @@ Set up your Express server.
     var app = express();
     app.use(express.static(__dirname + "/public")); // Set application root as /public
     app.use(bodyParser.json()); // Set request and response data format as JSON
+
+Create a database variable in the global scope so we can reuse the connection across routes.
+
+    var db; // Create outside database connection callback
+
+Set up database connection options.
+
+    var options = {
+      options: {
+        server: {
+          auto_reconnect: true,
+          socketOptions: {
+            connectTimeoutMS: 3600000,
+            keepAlive: 3600000,
+            socketTimeoutMS: 3600000
+          }
+        }
+      }
+    }
+
+Here, we're setting the connection timeout and lifetime to 1 hour and the server should attempt to reconnect if disconnected.
+
+## Create a database connection and start the server
+    mongodb.MongoClient.connect(process.env.MONGODB_URI, options, function(error, database) {
+        if (error) {
+            console.error(error);
+            process.exit(1);
+        }
+
+        db = database;
+        console.log("Database connection ready");
+
+        // Initialize app
+        var server = app.listen(process.env.PORT || 8080, function() {
+            var port = server.address().port;
+            console.log("App now running on port", port);
+        });
+    });
+
+    // Routes defined below.
+
+The connection string will be stored in an environment variable. Once the database connection is ready, we'll start serving our application through port 8080 by default or a port we establish in the environment.
+
+## Run application
+    node server.js
+
+You should see your application running.
+
+    Database connection ready.
+    App now running on port 8080
+
