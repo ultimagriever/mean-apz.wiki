@@ -73,3 +73,8 @@ This will install all the packages listed under `"dependencies"`.
     var bodyParser = require('body-parser');
     var mongodb = require('mongodb');
     var ObjectID = mongodb.ObjectID;
+
+Set up your Express server.
+    var app = express();
+    app.use(express.static(__dirname + "/public")); // Set application root as /public
+    app.use(bodyParser.json()); // Set request and response data format as JSON
