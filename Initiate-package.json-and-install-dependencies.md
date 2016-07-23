@@ -49,7 +49,10 @@ Running `npm init` will create a `package.json` file in your application root. T
       }
     }
 
+Save (`:wq`) then run
+
     npm install
+
 This will install all the packages listed under `"dependencies"`.
 
 # Create your MongoDB database with mLab
