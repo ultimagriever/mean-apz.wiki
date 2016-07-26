@@ -178,8 +178,19 @@ Let's get all our routes set up.
 
     curl http://localhost:8080/employees
 
-## Initiate a Git repository, then commit your code
+
+## Initiate a Git repository and ignore node_modules
 
     git init
+    vi .gitignore
+
+The `.gitignore` file specifies which directories and/or files won't be added to source control. Generated files, files that contain sensitive data (such as `.env`) and dependency folders (`node_modules`, `bower_components` et al) are listed here. You can use wildcards (`*`) and regular expressions in `.gitignore` as well.
+
+For now, we're going to add `node_modules` to `.gitignore`, so our node dependency files are not carried over to source control.
+
+    node_modules
+
+`:wq`, then
+
     git add .
-    git commit -m "Create Express server and initial routes"
+    git commit -m "Create Express server, set up initial routing and add .gitignore file"
