@@ -120,8 +120,8 @@ Let's get all our routes set up.
 
         newEmployee.createDate = new Date();
 
-        if (!(request.body.name || request.body.dateofbirth)) {
-            handleError(response, "Invalid user input", "Must provide name and date of birth.", 400); // 400 Bad Request
+        if (!(request.body.name || request.body.age)) {
+            handleError(response, "Invalid user input", "Must provide name and age.", 400); // 400 Bad Request
         }
 
         db.collection(EMPLOYEE_COLLECTION).insertOne(newCountdown, function(error, doc) {
@@ -169,3 +169,17 @@ Let's get all our routes set up.
             }
         });
     });
+
+## Test your routes
+
+    npm start
+
+    curl -H "Content-Type: application/json" --data '{"name": "John Doe", "age": 25, "job": "JavaScript Full-Stack Developer"}' http://localhost:8080/employees
+
+    curl http://localhost:8080/employees
+
+## Initiate a Git repository, then commit your code
+
+    git init
+    git add .
+    git commit -m "Create Express server and initial routes"
