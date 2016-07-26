@@ -48,4 +48,11 @@ After editing and saving `bower.json`, run:
 
     bower install
 
-This will install all dependencies listed in your `bower.json` to a folder called `bower_components`. 
+This will install all dependencies listed in your `bower.json` to a folder called `bower_components`.
+
+## Add bower_components to your .gitignore, then commit your changes
+
+    echo 'bower_components' >> .gitignore
+
+    git add .
+    git commit -m "Install Bower and add dependencies"
