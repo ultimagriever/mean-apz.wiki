@@ -17,3 +17,35 @@ You can also (optionally) install `bower` globally (so as to just run `bower` in
     bower init
 
 The process to initialize Bower is much like NPM: it will ask for a project name, description, entry file, keywords, author, license, homepage and other options. The default values are the same as described in your `package.json`.
+
+Let's edit our `bower.json`.
+
+    {
+      "name": "mean-apz",
+      "description": "The guide to create a MEAN app from a to z",
+      "main": "server.js",
+      "authors": [
+        "Pamela Argentino <argentinopam@hotmail.com>"
+      ],
+      "license": "MIT",
+      "keywords": [
+        "mongodb",
+        "express",
+        "angularjs",
+        "node.js"
+      ],
+      "homepage": "",
+      "dependencies": {
+        "angular": "angularjs#^1.5.7",
+        "bootstrap": "^3.3.6",
+        "angular-route": "^1.5.7"
+      }
+    }
+
+Notice how similar `bower.json`'s structure is to `package.json`.
+
+After editing and saving `bower.json`, run:
+
+    bower install
+
+This will install all dependencies listed in your `bower.json` to a folder called `bower_components`. 
