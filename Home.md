@@ -1,4 +1,4 @@
-# Welcome to the mean-tutorial wiki!
+# Welcome to the mean-apz wiki!
 
 Here is documented a step-by-step tutorial on how to create an application in the MEAN (MongoDB, Express, AngularJS, Node.js) stack.
 
