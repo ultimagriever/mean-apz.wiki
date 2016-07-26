@@ -36,9 +36,9 @@ Running `npm init` will create a `package.json` file in your application root. T
 Replace the contents of your `package.json` with the contents below.
 
     {
-      "name": "mean-tutorial",
+      "name": "mean-apz",
       "version": "1.0.0",
-      "description": "The complete guide to creating an application using the MEAN stack",
+      "description": "The complete guide to creating a MEAN app from a to z",
       "main": "server.js",
       "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1",
