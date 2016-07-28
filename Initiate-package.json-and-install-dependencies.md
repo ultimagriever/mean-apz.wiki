@@ -50,7 +50,7 @@ Replace the contents of your `package.json` with the contents below.
         "body-parser": "^1.15.2",
         "express": "^4.14.0",
         "mongodb": "^2.2.1",
-        "node-env-file": "^0.1.8"
+        "dotenv": "^2.0.0"
       }
     }
 
