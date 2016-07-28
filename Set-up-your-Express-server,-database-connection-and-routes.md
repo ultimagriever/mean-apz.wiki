@@ -3,6 +3,25 @@
 * Create a user with which to access the newly created database.
 * Create a collection inside your database.
 
+## Create .env and .env.example files
+
+Your `.env` file will contain any sensitive environment-specific information, such as database connection info, any keys/secrets pertaining to your application and data that will vary between environments (development, QA, production).
+
+In our example, we're only going to set our new database's connection string to our `.env`.
+
+    echo 'MONGODB_URI=mongodb://user:password@ds[port].mlab.com:[port]/database_name' >> .env
+
+We should also create an `.env.example` file that _will_ be committed to source control. This file will contain all variables that should be set in our application, but without values (obviously).
+
+    echo 'MONGODB_URI=' >> .env.example
+
+If you're wont to create `.env`  files for each environment, go ahead, just be careful to not let them slip into source control.
+
+    echo '.env*' >> .gitignore
+    echo '!env.example' >> .gitignore
+
+This way, all `.env` files, except `.env.example`, are ignored by git.
+
 # Create server.js file
     vi server.js
 ## Require all necessary dependencies
@@ -11,7 +30,14 @@
     var path = require('path');
     var bodyParser = require('body-parser');
     var mongodb = require('mongodb');
+    var env = require('dotenv');
     var ObjectID = mongodb.ObjectID;
+
+Initiate your `.env` file.
+
+    env.config({ silent: true });
+
+Setting `silent` to `true` will make `dotenv` fail silently. This will be important later on.
 
 Set up your Express server.
 
