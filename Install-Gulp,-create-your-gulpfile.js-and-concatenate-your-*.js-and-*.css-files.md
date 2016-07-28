@@ -82,6 +82,25 @@ Now for our actual tasks.
     
     gulp.task('default', ['js', 'css']);
 
-It's important to note on the order of the array in our `js` task. It should be the same order you're supposed to import the same scripts into your front-end (e.g. `jquery.min.js` before `angular.min.js` so AngularJS uses jQuery, and so on).
+It's important to note on the order of the array in our `js` task. It should be the same order you're supposed to import the same scripts into your front-end (e.g. `jquery.min.js` before `angular.min.js` so AngularJS uses jQuery, and so on). Since CSS does not need to be concatenated in order, we just add a wildcard path to `.css` files and merge them.
 
-The above tasks will take the files listed in the array provided to `gulp.src` and concatenate (join) those files under a single `3rd-party` file, minify the generated file, then move it to the supplied destination (in this case, either `public/js`, `public/css` or `public/fonts`).
+The above tasks will take the files listed in the array provided to `gulp.src` and concatenate (merge) those files into a single `3rd-party` file, minify the generated file, then move it to the supplied destination (in this case, either `public/js`, `public/css` or `public/fonts`). The `default` task will run both `js` and `css` tasks, in this order.
+
+To run the `default` task, just run
+
+    gulp
+
+on your command line.
+
+## Add your concatenated files to .gitignore, then commit
+
+Since these new files created by Gulp will constantly change and are redundant to our `bower_components`, we also don't add them to source control.
+
+    echo 'public/js/3rd-party.js' >> .gitignore
+    echo 'public/css/3rd-party.css' >> .gitignore
+    echo 'public/fonts/*' >> .gitignore
+
+Now, let's commit our changes.
+
+    git add .
+    git commit -m "Add Gulp tasks"
