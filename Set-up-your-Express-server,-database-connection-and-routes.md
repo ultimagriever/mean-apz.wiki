@@ -106,11 +106,11 @@ Configuring a route is as easy as
       console.log('GET /route-name');
     });
 
-Run your application, then
+Run your application, then, on a new console window or tab,
 
     curl http://localhost:8080/route-name
 
-You should see `GET /route-name` echoed on your console.
+You should see `GET /route-name` echoed to your console, in the same window you started your server (not after `curl`).
 
 ## Set the MongoDB collections you wish to use in your application
 
