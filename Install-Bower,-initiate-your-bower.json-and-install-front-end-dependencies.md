@@ -56,3 +56,5 @@ This will install all dependencies listed in your `bower.json` to a folder calle
 
     git add .
     git commit -m "Install Bower and add dependencies"
+
+Next step: [Install Gulp, create gulpfile.js and concatenate your *.js and *.css files](https://github.com/ultimagriever/mean-apz/wiki/Install-Gulp,-create-your-gulpfile.js-and-concatenate-your-*.js-and-*.css-files)
