@@ -220,3 +220,5 @@ For now, we're going to add `node_modules` to `.gitignore`, so our node dependen
 
     git add .
     git commit -m "Create Express server, set up initial routing and add .gitignore file"
+
+Next step: [Install Bower, initiate bower.json and install front-end dependencies](https://github.com/ultimagriever/mean-apz/wiki/Install-Bower,-initiate-your-bower.json-and-install-front-end-dependencies)
