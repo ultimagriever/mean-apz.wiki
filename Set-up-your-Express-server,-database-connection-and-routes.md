@@ -15,13 +15,6 @@ We should also create an `.env.example` file that _will_ be committed to source 
 
     echo 'MONGODB_URI=' >> .env.example
 
-If you're wont to create `.env`  files for each environment, go ahead, just be careful to not let them slip into source control.
-
-    echo '.env*' >> .gitignore
-    echo '!env.example' >> .gitignore
-
-This way, all `.env` files, except `.env.example`, are ignored by git.
-
 # Create server.js file
     vi server.js
 ## Require all necessary dependencies
@@ -211,6 +204,15 @@ Let's get all our routes set up.
     echo "node_modules" >> .gitignore
 
 Because `node_modules` is a folder containing only third party dependencies and `package.json` is already responsible for managing those dependencies and keeping them up to date, we're not adding it to our source control. Instead, every time we clone our repo somewhere else, we just need to run `npm install`.
+
+Also, if you're wont to create `.env`  files for each environment, go ahead, just be careful to not let them slip into source control.
+
+    echo '.env*' >> .gitignore
+    echo '!env.example' >> .gitignore
+
+This way, all `.env` files, except `.env.example`, are ignored by git.
+
+Next, tell git to track all files, then commit to source control. Git will automatically ignore any patterns listed under `.gitignore`.
 
     git add .
     git commit -m "Create Express server, set up initial routing and add .gitignore file"
