@@ -50,6 +50,8 @@ These routes indicate which template should be injected into `index.html`'s `ng-
 
 Let's have them all created.
 
+### list.html
+
     vi list.html
 
     <div class="row">
@@ -95,3 +97,4 @@ Let's have them all created.
         </table>
     </div>
     
+### employees.html
