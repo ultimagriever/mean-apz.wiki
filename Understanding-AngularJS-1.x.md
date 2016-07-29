@@ -8,3 +8,7 @@ Well, Angular 2 has not been officially released yet, it's been in development f
 
 ## How does AngularJS 1.x work?
 AngularJS is a great framework for Single-page Applications (SPAs), which is... sort of our case. We declare a `ng-app` in the `<html>` tag of our index page, and the entire application will basically run on it, even though it does not appear so for the user. This makes page loading very fast and the application looks more fluid.
+
+## Well, then, let's get to work!
+
+[Roger!]
