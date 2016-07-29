@@ -150,7 +150,7 @@ Let's get all our routes set up.
             handleError(response, "Invalid user input", "Must provide name and age.", 400); // 400 Bad Request
         }
 
-        db.collection(EMPLOYEE_COLLECTION).insertOne(newCountdown, function(error, doc) {
+        db.collection(EMPLOYEE_COLLECTION).insertOne(newEmployee, function(error, doc) {
             if (error) {
                 handleError(response, error.message, "Failed to create employee");
             } else {
