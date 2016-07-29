@@ -10,8 +10,8 @@ Take, for instance, the LAMP (Linux, Apache, MySQL, PHP) stack. In the view laye
 2. [Set up your Express server, database connection and routes](https://github.com/ultimagriever/mean-apz/wiki/Set-up-your-Express-server,-database-connection-and-routes)
 3. [Install Bower, initiate your bower.json and install front-end dependencies](https://github.com/ultimagriever/mean-apz/wiki/Install-Bower,-initiate-your-bower.json-and-install-front-end-dependencies)
 4. [Install Gulp, create your gulpfile.js and concatenate your *.js and *.css files](https://github.com/ultimagriever/mean-apz/wiki/Install-Gulp,-create-your-gulpfile.js-and-concatenate-your-*.js-and-*.css-files)
-5. Understanding AngularJS 1.x
-6. Creating your initial page with AngularJS 1.x
+5. [Understanding AngularJS 1.x](https://github.com/ultimagriever/mean-apz/wiki/Understanding-AngularJS-1.x)
+6. [Creating your initial page with AngularJS 1.x](https://github.com/ultimagriever/mean-apz/wiki/Creating-your-initial-page-with-AngularJS-1.x)
 7. Set up your AngularJS 1.x app module and routing
 8. Creating your own directive
 9. Deploy to Heroku
