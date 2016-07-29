@@ -52,3 +52,15 @@ Our `index.html` should look roughly like this:
 Both `ng-app` and `ng-view` are AngularJS _directives_, which we should cover in the next step. `ng-app` will load every module, service, controllers and directives applied to the declared app, whilst our components will be loaded inside the `div` tag containing the `ng-view` directive.
 
 Notice how we're loading here the `3rd-party.js` and `3rd-party.css` files we generated with Gulp. Instead of manually including every JavaScript and every CSS file in our `bower_components` folder, we're importing a single file comprising all of them, and, should we have to add more dependencies, we just have to update our `gulpfile.js` accordingly and run `gulp` in our terminal.
+
+## Start the server, then access localhost in your browser
+
+    npm start
+    open http://localhost:8080
+
+You should see a Bootstrap-styled page displaying "My first AngularJS 1.x app".
+
+## Commit your changes
+
+    git add .
+    git commit -m "Create index.html page"
