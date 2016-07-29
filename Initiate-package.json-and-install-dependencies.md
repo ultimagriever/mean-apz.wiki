@@ -58,4 +58,6 @@ Save (`:wq`) then run
 
     npm install
 
-This will install all the packages listed under `"dependencies"`.
+This will install all the packages listed under `"dependencies"` to a folder called `node_modules`.
+
+On to our next step: [Set up your Express server and routes](https://github.com/ultimagriever/mean-apz/wiki/Set-up-your-Express-server,-database-connection-and-routes)
