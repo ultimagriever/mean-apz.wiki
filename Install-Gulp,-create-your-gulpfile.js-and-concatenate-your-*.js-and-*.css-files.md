@@ -1,6 +1,7 @@
 # Install Gulp
 
     npm install --save gulp
+    npm install -g gulp
     npm install --save gulp-concat
     npm install --save gulp-uglify
     npm install --save gulp-minify-css
@@ -49,7 +50,12 @@ Save your file, then
 
     gulp print
 
-This should run your `print` task.
+This should be the output:
+
+    [00:46:30] Using gulpfile ~/mean/mean-apz/gulpfile.js
+    [00:46:30] Starting 'print'...
+    Hey, I'm a gulp task!
+    [00:46:30] Finished 'print' after 322 μs
 
 Now for our actual tasks.
 
@@ -62,7 +68,7 @@ Now for our actual tasks.
         ])
         .pipe(concat('3rd-party.js'))
         .pipe(uglify())
-        .pipe(gulp.dest(APPLICATION_PATH + 'js'))
+        .pipe(gulp.dest(PATH + 'js'))
     
     });
     
@@ -73,10 +79,10 @@ Now for our actual tasks.
       ])
         .pipe(concat('3rd-party.css'))
         .pipe(minifyCss())
-        .pipe(gulp.dest(APPLICATION_PATH + 'css'));
+        .pipe(gulp.dest(PATH + 'css'));
     
       gulp.src('./bower_components/bootstrap/fonts/*.*') // Import Bootstrap Glyphicons
-        .pipe(gulp.dest(APPLICATION_PATH + 'fonts'));
+        .pipe(gulp.dest(PATH + 'fonts'));
     });
     
     gulp.task('default', ['js', 'css']);
