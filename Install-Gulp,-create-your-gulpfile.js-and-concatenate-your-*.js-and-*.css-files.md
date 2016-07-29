@@ -4,7 +4,6 @@
     npm install --save gulp-concat
     npm install --save gulp-uglify
     npm install --save gulp-minify-css
-    npm install --save main-bower-files
 
 ## What is Gulp?
 
