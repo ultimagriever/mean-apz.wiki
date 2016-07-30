@@ -262,4 +262,164 @@ Let's declare our `Employee` service.
   
 Note that we're chaining everything after `angular.module("employeesApp")`. This is so we don't declare it multiple times (although it doesn't break your app, DRY still applies).
 
-We have now created an Employees service that has handlers for every CRUD operation requesting our Express server endpoints directly. It is possible to create a whole API with Express and host it elsewhere, then serve your AngularJS application with nginx or whatever other service you may like and call those endpoints remotely. 
+We have now created an Employees service that has handlers for every CRUD operation requesting our Express server endpoints directly. It is possible to create a whole API with Express and host it elsewhere, then serve your AngularJS application with nginx or whatever other service you may like and call those endpoints remotely.
+
+### Setting up controllers
+
+For starters, let's create our `ListController` controller. We already have it set up to a route in our config, pointing to our `list.html` component. In `list.html`, we call an `employees` variable that's seemingly not declared anywhere. We're going to declare it in our controller, like this:
+
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })    .controller("ListController", function(employees, $scope) {
+      $scope.employees = employees.data;
+    })
